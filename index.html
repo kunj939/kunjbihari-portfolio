@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kunjbihari — AI Engineer, Consultant &amp; Product Builder</title>
+    <meta
+      name="description"
+      content="Kunjbihari, AI engineer at Nomura Research Institute and founder of Yaitro and TableBloom. Explore private AI systems, travel planning, restaurant software and clustering research."
+>
+    <link rel="canonical" href="https://kunj.yaitro.com/">
+    <link rel="icon" href="assets/k.svg">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body id="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="#home"
+        ><img src="assets/k.svg" alt="" width="32" height="32">Kunjbihari</a
+      >
+      <nav aria-label="Main">
+        <a href="#projects">Work</a><a href="#research">Research</a
+        ><a href="#work">Experience</a><a href="#about">About</a>
+      </nav>
+      <a class="talk" href="#contact"
+        >Let’s talk <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <main id="main">
+      <div class="hero">
+        <div>
+          <div class="role label">
+            AI Engineer · Consultant · Product Builder
+          </div>
+          <h1>
+            I build private<br>AI systems and<br>products for the<br><em
+              >real world.</em
+            >
+          </h1>
+          <p>
+            I build offline AI at Nomura Research Institute (NRI). I’m an IIT
+            Bombay alumnus and the founder of Yaitro and TableBloom.
+          </p>
+          <div class="actions">
+            <a class="button" href="#projects"
+              >Explore my work <span aria-hidden="true">↓</span></a
+            ><a id="resume" download href="Kunjbihari-Resume.pdf"
+              >Download résumé
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 20 20"
+                aria-hidden="true"
+              >
+                <path
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  fill="none"
+                  d="M10 1V13M5 8L10 13L15 8M3 13V18H17V13"
+                /></svg
+            ></a>
+          </div>
+        </div>
+        <figure>
+          <img
+            src="assets/landscape.svg"
+            width="600"
+            height="480"
+            alt="Illustrative wireframe surface with three peaks"
+>
+          <figcaption class="label">
+            Fig. 01 &nbsp; / &nbsp; Loss landscape
+          </figcaption>
+        </figure>
+      </div>
+      <section id="projects">
+        <h2>Selected work <sup>(03)</sup></h2>
+        <article id="nri">
+          <div
+            class="preview diagram"
+            role="img"
+            aria-label="Conceptual architecture. A team interface connects to agents that use retrieval and offline models within a private boundary."
+          >
+            <div class="boundary">
+              <small>Private environment</small><b>Team interface</b><i></i
+              ><b>AI agents</b><i></i>
+              <div><b>Retrieval</b><b>Offline LLMs</b></div>
+            </div>
+          </div>
+          <div>
+            <div class="label">01 / NRI · Internal platform</div>
+            <h3>Private AI at NRI</h3>
+            <p>
+              Teams needed AI tools that could work entirely offline. I built
+              NRI’s first in-house AI platform, from model serving to the
+              interface.
+            </p>
+            <small>LLMs · RAG · FastAPI · React</small>
+            <details>
+              <summary>Read case study</summary>
+              <h4>Keeping inference local</h4>
+              <p>
+                I configured the GPU environment and deployed language models
+                locally. Retrieval brings relevant context into the prompt so
+                the model can answer without calling an external service.
+              </p>
+              <h4>Giving teams a choice</h4>
+              <p>
+                I organized independent agents by industry and capability. Teams
+                can enable the skills they need through a shared interface. The
+                platform is internal. The diagram illustrates the concept.
+              </p>
+              <a href="https://www.nri.com/en">About NRI ↗</a>
+            </details>
+          </div>
+        </article>
+        <article id="yaitro">
+          <div class="preview">
+            <img
+              src="assets/yaitro.com.jpg"
+              loading="lazy"
+              width="1280"
+              height="840"
+              alt="Yaitro trip planner with a sample Jaipur itinerary"
+>
+          </div>
+          <div>
+            <div class="label">02 / Founder · Live product</div>
+            <h3>Yaitro</h3>
+            <p>
+              How far can a travel budget go? I built Yaitro to turn dates,
+              interests and a spending limit into a day-by-day trip.
+            </p>
+            <small>Generative AI · Knowledge graph</small>
+            <details>
+              <summary>Read case study</summary>
+              <h4>One plan for the whole trip</h4>
+              <p>
+                Travellers and agents have to reconcile routes, places to stay
+                and costs across separate searches. I brought those decisions
+                into a single itinerary for trips in India and abroad.
+              </p>
+              <h4>From preferences to a route</h4>
+              <p>
+                Yaitro pairs generative AI with the India Travel Knowledge Tree.
+                The live planner lays out activities, meals, stays and transport
+                by day, with estimated expenses so travellers can compare the
+                plan with their budget.
+              </p>
+            </details>
+            <a href="https://yaitro.com">Visit Yaitro ↗</a>
+          </div>
+        </article>
+        <article id="tablebloom">
+          <div class="preview">
+            <img
+              src="assets/tablebloom.in.jpg"
+              loading="lazy"
+              width="1280"
+              height="840"
+              alt="TableBloom restaurant login and QR ordering instructions"
+>
+          </div>
+          <div>
+            <div class="label">03 / Founder · Live product</div>
+            <h3>TableBloom</h3>
+            <p>
+              I built restaurant software that connects the menu at a guest’s
+              table to the team handling orders and bills.
+            </p>
+            <small>Web SaaS · JavaScript · QR codes</small>
+            <details>
+              <summary>Read case study</summary>
+              <h4>Ordering without an account</h4>
+              <p>
+                Guests want to see the menu and order quickly. I made a
+                restaurant’s QR code the entry point. A scan opens its menu
+                directly in the browser, without a customer login.
+              </p>
+              <h4>Two sides of the table</h4>
+              <p>
+                The web app separates guest ordering from the restaurant login.
+                Staff can manage orders and table bills while customers use
+                their own phones. The restaurant login is live.
+              </p>
+            </details>
+            <a href="https://tablebloom.in">Visit TableBloom ↗</a>
+          </div>
+        </article>
+      </section>
+      <section id="research" class="split">
+        <div>
+          <div class="label">Research / In preparation</div>
+          <h2>λ-Fusion clustering</h2>
+          <p>
+            Two students can write about the same topic and feel very
+            differently about it. Tanmay Shah and I combine meaning and emotion
+            to cluster open-ended student feedback.
+          </p>
+          <p>
+            We compare λ-Fusion with established clustering methods. The anger
+            cluster feeds a Difficulty-Weighted Anger Index that flags courses
+            for closer review.
+          </p>
+        </div>
+        <img
+          src="assets/fusion.svg"
+          loading="lazy"
+          width="500"
+          height="310"
+          alt="Illustration of three overlapping point clusters"
+>
+      </section>
+      <section id="work">
+        <h2>Experience</h2>
+        <div class="row">
+          <small>Jun 2026 — Present</small>
+          <div>
+            <h3>Associate Consultant, AI · NRI Group</h3>
+            <p>
+              I build private AI systems, from offline model deployment to the
+              agents and interfaces teams use.
+            </p>
+          </div>
+        </div>
+        <div class="row">
+          <small>May — Jul 2025</small>
+          <div>
+            <h3>
+              Data Engineering &amp; Applied AI Intern · Goa Institute of
+              Management
+            </h3>
+            <p>
+              I linked social media sentiment to company risk events using named
+              entity recognition and fuzzy matching to reconcile company names
+              across sources.
+            </p>
+          </div>
+        </div>
+        <div class="row">
+          <small>Oct — Dec 2024</small>
+          <div>
+            <h3>Placement Interview Coordinator · IIT Bombay</h3>
+            <p>
+              I coordinated campus interviews between students and recruiting
+              companies.
+            </p>
+          </div>
+        </div>
+        <div id="education" class="row">
+          <h3>Education</h3>
+          <div>
+            <strong>IIT Bombay · 2024–2026</strong>
+            <p>Master’s in Applied Statistics &amp; Informatics</p>
+            <strong>BIT Mesra · 2021–2024</strong>
+            <p>B.Sc. Physics (Hons.)</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Skills</h3>
+          <div>
+            <strong>AI systems</strong>
+            <p>Offline LLMs, retrieval-augmented generation, agents, NLP</p>
+            <strong>Data engineering</strong>
+            <p>Python, API ingestion, web scraping, entity resolution</p>
+            <strong>Backend</strong>
+            <p>FastAPI, GPU configuration, model serving</p>
+            <strong>Product development</strong>
+            <p>React, JavaScript, SaaS, knowledge graphs</p>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="row">
+        <h2>About me</h2>
+        <div>
+          <p>
+            I studied physics to understand how the universe works. (Plot twist:
+            the universe won.) So I switched to statistics to understand how
+            data works. Now I spend my days making machines think without ever
+            calling the internet.
+          </p>
+          <p>Fuelled by chai, curiosity and <code>nvidia-smi</code>.</p>
+          <h3>Beyond the work</h3>
+          <p>
+            I watch every ball of cricket. Predicting a batting collapse is
+            still harder than training a model. I play basketball, though my
+            jump shot is less consistent than my models.
+          </p>
+          <p>
+            Rap is the soundtrack to most of my late-night builds. As for
+            shayari, I read it, quote it and love it. My first original sher is
+            still loading: 3%.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="label">Contact / Gurugram, India</div>
+      <h2>Let’s work together.</h2>
+      <a href="mailto:Kunj07382@gmail.com">Kunj07382@gmail.com ↗</a>
+      <a href="https://github.com/Kvmeena12">GitHub ↗</a
+      ><a href="https://www.linkedin.com/in/kvmeena/">LinkedIn ↗</a
+      ><a href="#home">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
